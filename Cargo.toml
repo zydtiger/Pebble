@@ -15,8 +15,8 @@ serde = { version = "1.0", features = ["derive"] }
 thiserror = "2.0"
 toml = "1.1"
 uuid = { version = "1.27", features = ["v4"] }
-rusqlite = { version = "0.40", features = ["bundled"] }
-uniffi = "=0.32.2"
+rusqlite = { version = "0.43", features = ["bundled"] }
+uniffi = "=0.33.0"
 
 [profile.dev]
 debug = "line-tables-only"
